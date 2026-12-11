@@ -1,223 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Page</title>
-    <link rel="icon" href="images/LightningBob.gif">
-
-
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
-    <!-- styles -->
+    <title>About | Keyur Rana</title>
+    <meta name="description" content="About Keyur Rana: design verification engineer (SystemVerilog, UVM) with a B.S. in Electrical Engineering and an M.S. in Electrical and Computer Engineering from Rutgers University.">
+    <meta name="theme-color" content="#0b1622">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="About | Keyur Rana">
+    <meta property="og:description" content="Design verification, Rutgers ECE education, coursework, and certifications.">
+    <meta property="og:image" content="https://keyur123222.github.io/website/images/og.jpg">
+    <meta property="og:url" content="https://keyur123222.github.io/website/about.html">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="stylesheet" href="main.css">
-
+    <script src="site.js" defer></script>
+    <script src="storm.js" defer></script>
 </head>
+<body>
+    <header id="site-header"></header>
 
-<body style="background-image: linear-gradient(#e0dddd, grey);">
-    <!-- navbar -->
-    <div class="container">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-            <a href="#" class="navbar-brand">
-                <img src="./images/RutgersLogo2.png" alt="Rutgers Logo" width="24" height="24"
-                    class="d-incline-block align-top" />utgers University</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#toggleMobileMenu"
-                aria-controls="toggleMobileMenu" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="toggleMobileMenu">
-                <ul class="navbar-nav ms-auto text-center">
-                    <li>
-                        <a href="./index.html" class="nav-link">Home</a>
-                    </li>
-                    <li>
-                        <a href="./projects.html" class="nav-link">Projects</a>
-                    </li>
-                    <li>
-                        <a href="#" class="nav-link">About</a>
-                    </li>
-                    <li>
-                        <a href="./contact.html" class="nav-link">Contact</a>
-                    </li>
-                </ul>
+    <main>
+        <!-- Intro -->
+        <section class="section page-top">
+            <div class="container profile">
+                <img class="profile-photo" src="images/profile.jpg" alt="Portrait of Keyur Rana" width="700" height="700">
+                <div>
+                    <p class="eyebrow">About me</p>
+                    <h1>Keyur Rana</h1>
+                    <p class="profile-role">Digital Design Verification Engineer</p>
+                    <div class="profile-bio">
+                        <p>Hello! I'm Keyur, an electrical and computer engineer who loves to keep learning. I earned my Bachelor of Science in Electrical Engineering from Rutgers University in May 2024, followed by a Master of Science in Electrical and Computer Engineering in May 2025, with concentrations in Solid State Electronics and Computer Engineering.</p>
+                        <p>My interest in electrical engineering goes back to my childhood. My father worked in a mill, and I got to see industrial processes up close. The milling itself didn't hold my attention, but the technology driving it did. The motors, the unsung heroes behind the whole process, caught my eye and sparked my curiosity.</p>
+                        <p>That early exposure grew into a passion for understanding how technology works, especially where hardware meets real-world applications. I'm particularly interested in Field-Programmable Gate Arrays (FPGAs) and Radio Frequency (RF) technology.</p>
+                        <p>Today, most of my work is in design verification: making sure digital hardware does exactly what it's supposed to before it reaches silicon, using SystemVerilog and UVM.</p>
+                        <p>I'm committed to going deeper into these areas, and I'm eager to apply what I've learned to real-world challenges and make a positive impact.</p>
+                    </div>
+                    <ul class="interest-list" aria-label="Interests">
+                        <li>Design verification</li>
+                        <li>SystemVerilog</li>
+                        <li>UVM</li>
+                        <li>FPGA design</li>
+                        <li>RF</li>
+                        <li>Embedded systems</li>
+                        <li>Digital IC design</li>
+                        <li>Signal processing</li>
+                    </ul>
+                    <div class="btn-row">
+                        <a class="btn btn-primary" href="https://www.linkedin.com/in/KeyRana/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+                    </div>
+                </div>
             </div>
-        </nav>
-    </div>
+        </section>
 
-   <!-- about me -->
-    <div class="card">
-        <div class="profile-sidebar">
-            <img class="profile-image" src="./images/keyur3.jpg" alt="Avatar">
-            <a class="resume-btn" href="./projects/Certificates/Keyur Rana Resume.pdf" target="_blank">Resume</a>
-            <a class="resume-btn" href="https://www.linkedin.com/in/KeyRana/" target="_blank">LinkedIn</a>
-        </div>
-        <div class="profile-main">
-            <h2 class="profile-name">Keyur Rana</h2>
-            <p class="profile-position">Electrical Engineering Student</p>
-            <p class="profile-body">Hello! I’m Keyur Rana, a passionate Electrical Engineering enthusiast on a journey of continuous learning and exploration. I recently earned my Bachelor of Science degree in Electrical Engineering in May 2024 and am currently on the path to completing my Master's degree in the same field, with an expected graduation in May 2025.
-            
-            </p>
-            <br>
-            <p class="profile-body">My fascination with electrical engineering traces back to my childhood experiences. Growing up, I had the privilege of witnessing the intricacies of industrial processes firsthand, thanks to my father's profession as a mill worker. While the milling process itself didn't captivate me, I found myself drawn to the underlying technology driving it forward. It was the motors—the unsung heroes facilitating the milling process—that caught my attention and ignited my curiosity.</p>
-            <br>
+        <hr class="divider">
 
-            
-            <p class="profile-body">This early exposure ignited a passion within me for understanding the intricate workings of technology, particularly in the realm of electrical engineering. I am deeply intrigued by the convergence of hardware and its real-world applications, with a keen interest in areas such as Field-Programmable Gate Arrays (FPGAs) and Radio Frequency (RF) technology.</p>
-            
+        <!-- Education -->
+        <section class="section" id="education">
+            <div class="container">
+                <p class="eyebrow">Education</p>
+                <h2 class="section-title">Rutgers University</h2>
+                <div class="edu">
+                    <img class="edu-logo" src="images/RutgersLogo.png" alt="Rutgers, The State University of New Jersey" loading="lazy">
+                    <div>
+                        <h3>School of Engineering</h3>
+                        <ul>
+                            <li>M.S. Electrical and Computer Engineering, May 2025<br><span class="edu-note">Concentrations: Solid State Electronics; Computer Engineering</span></li>
+                            <li>B.S. Electrical Engineering, May 2024</li>
+                        </ul>
+                    </div>
+                </div>
 
-            <br>
-            <p class="profile-body">As I continue my academic journey, I am committed to delving deeper into these areas, seeking to expand my knowledge and skills to contribute meaningfully to the field. Beyond academia, I am eager to apply my learnings to address real-world challenges and make a positive impact.</p>
-            <br>
+                <h3 class="subsection-title">Relevant coursework</h3>
+                <div class="courses">
+                    <div class="course grad">
+                        <h4>Integrated Circuit Design</h4>
+                        <span class="course-code">16:332:588 &middot; Graduate</span>
+                        <p>Digital IC design in NMOS, CMOS, bipolar BiCMOS, and GaAs FETs; fabrication and modeling; sequential logic, semiconductor memories, gate arrays, and PLAs.</p>
+                    </div>
+                    <div class="course">
+                        <h4>Computer Architecture and Assembly Language</h4>
+                        <span class="course-code">14:332:331</span>
+                        <p>Assembly and machine code, ALU design, datapath and control, pipelining, memory hierarchy, I/O, and multicore processors.</p>
+                    </div>
+                    <div class="course">
+                        <h4>Digital Logic Design</h4>
+                        <span class="course-code">14:332:231</span>
+                        <p>Boolean algebra, K-maps, combinational and sequential logic, and synchronous state machine design.</p>
+                    </div>
+                    <div class="course">
+                        <h4>Embedded Systems</h4>
+                        <span class="course-code">14:332:493</span>
+                        <p>FPGA implementation with VHDL: coding principles, hardware implementation, and embedded software, with labs on Zybo FPGA boards.</p>
+                    </div>
+                    <div class="course">
+                        <h4>Digital Electronics</h4>
+                        <span class="course-code">14:332:366</span>
+                        <p>Logic gates with MOSFETs and BJTs; NMOS, CMOS, TTL, and ECL logic families; digital memory circuits.</p>
+                    </div>
+                    <div class="course">
+                        <h4>Digital Signal Processing</h4>
+                        <span class="course-code">14:332:346</span>
+                        <p>Sampling and quantization, A/D and D/A converters, convolution, z-transforms, FFTs, and analog and digital filter design.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <p class="profile-body"></p>
-        </div>
-    </div>
+        <hr class="divider">
 
-    <!-- education -->
-    <div class="cardcustom">
-        <div class="profile-main">
-            <h2 class="profile-name">Education</h2>
-            <img class="profile-custom" src="./images/RutgersLogo.png" alt="">
-            
-            <p class="profile-position">Related Coursework</p>
-            <p class="profile-body"><b>Principles of Electrical Engineering I (14:332:221):</b><br>Circuit elements, Independent
-                sources, Dependent sources, Circuit analysis in DC and AC steady state, Network theorems,
-                Operational amplifiers, Power Computations.</p>
+        <!-- Certifications -->
+        <section class="section" id="certifications">
+            <div class="container">
+                <p class="eyebrow">Recognition</p>
+                <h2 class="section-title">Certifications &amp; awards</h2>
+                <p class="section-lead">Click a certificate to view the full document.</p>
+                <div class="grid">
+                    <article class="card">
+                        <img class="card-img cert-img" src="projects/Certificates/nasa1.JPG" alt="NASA HUNCH Design and Prototyping Finalist certificate, Johnson Space Center" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">NASA HUNCH &middot; April 2019</p>
+                            <h3>Design &amp; Prototyping Finalist</h3>
+                            <p>Presented at NASA's Johnson Space Center for the collapsible sleeping quarter project.</p>
+                            <a class="card-link" href="projects/Certificates/NASA1.pdf" target="_blank" rel="noopener">View certificate</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img cert-img" src="projects/Certificates/nasa2.JPG" alt="NASA HUNCH Group Achievement Award certificate" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">NASA HUNCH &middot; May 2019</p>
+                            <h3>Group Achievement Award</h3>
+                            <p>For contributions in support of NASA HUNCH and the International Space Station Program.</p>
+                            <a class="card-link" href="projects/Certificates/NASA2.pdf" target="_blank" rel="noopener">View certificate</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img cert-img" src="projects/Certificates/Inventor.JPG" alt="Autodesk Certified User: Inventor certificate" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Autodesk &middot; June 2017</p>
+                            <h3>Autodesk Certified User: Inventor</h3>
+                            <p>Industry certification in 3D CAD modeling with Autodesk Inventor.</p>
+                            <a class="card-link" href="projects/Certificates/Autodesk%20Inventor.pdf" target="_blank" rel="noopener">View certificate</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
 
-            <p class="profile-body"><br><b>Principles of Electrical Engineering II (14:332:222):</b><br>Passive and active filter circuit design, Butterworth filter design, transient analysis by classical methods and by
-            Laplace Transform analysis, step and impulse response, two-port networks, Introduction to Fourier Series, three phase
-            circuits.</p>
-            
-            <p class="profile-body"><br><b>Digital Logic Design (14:332:231):</b><br>Binary arithmetic, Boolean algebra, K-maps,
-                Combinational circuit synthesis, Combinational MSI circuits, Sequential
-                logic, Synchronous state machine design, Sequential MSI circuits.</p>
-
-            <p class="profile-body"><br><b>Multivariable Calculus (01:640:251):</b><br>This course covers multi-variable and vector
-                    calculus. Topics include
-                    analytic geometry of three dimensions, partial
-                    derivatives, optimization techniques, multiple integrals, vectors in Euclidean space, and vector analysis.</p>
-                
-            <p class="profile-body"><br><b>Differential Equations for Engineering and Physics (01:640:244):</b><br>First- and
-                    second-order ordinary differential equations; introduction to linear algebra and to systems of ordinary
-                    differential equations.</p>
-
-            <p class="profile-body"><br><b>Introduction to Computer for Engineers (14:440:127):</b><br>Introduction to MATLAB, a powerful programming package for engineers and
-            scientists. Students will learn the fundamentals of MATLAB, how to write programs in MATLAB, and how to solve
-            engineering problems using MATLAB. Emphasis on problem-solving skills and mathematical tools of importance in
-            engineering.</p>       
-           
-            <p class="profile-body"><br><b>Introduction to Computer Science (01:198:111):</b><br>Intensive introduction to computer science. Problem solving through decomposition. Writing, debugging, and analyzing
-            programs in Java. Algorithms for sorting and searching. Introduction to data structures, recursion.</p>
-
-            <p class="profile-body"><br><b>Introduction to Discrete Structures I (01:198:205):</b><br>To introduce the student to the mathematical tools of logic and induction, and to the basic definitions and theorems concerning relations, functions, and sets. Later courses in the computer science curriculum build on the mathematical foundations covered here. Particular emphasis is placed on inductive definitions and proofs, with application to problems in computer science.</p>       
-
-            <p class="profile-body"><br><b>Computer Architecture and Assembly Language (14:332:331):</b><br>History and principles of computer architecture. Computer organization, Assembly language and machine code, computer arithmetic, ALU design, computer performance, datapath and control, pipelining, memory hierarchy, I/O devices, multiprocessor architectures, and mobile and multicore processors.</p>
-            
-            <p class="profile-body"><br><b>Digital Electronics (14:332:366):</b><br>Principles of digital electronics, implementation of logic gates with MOSFETs and BJTs. Understanding and analysis of different logic families including NMOS CMOS, TTL and ECL. Fundamentals of digital memory circuits.</p>    
-            
-            <p class="profile-body"><br><b>Analog Electronics (14:332:463):</b><br>Feedback amplifier analysis, Frequency response of BJT and FET amplifiers, and frequency response with feedback stability, operational amplifiers.</p>    
-            
-            <p class="profile-body"><br><b>Digital Signal Processing (14:332:346):</b><br>Introduction to digital signal processing, sampling and quantization, A/D and D/A converters,
-                discrete time systems, convolution, z-transforms, transfer functions, digital filter realizations, fast
-                Fourier transforms, analog & digital filter design, digital audio applications.</p>
-
-            <p class="profile-body"><br><b>Introduction to Robotics and Computer Vision (14:332:472):</b><br>Introduction to computer vision and robotics. Image formation and analysis. Rigid body and coordinate frame transformations. Low-level vision and edge detection. Models for shading and illumination. Camera models and calibration. 3-D stereo reconstruction. Epipolar geometry and fundamental matrices. Motion estimation.</p>    
-            
-            <p class="profile-body"><br><b>System Analysis (16:332:501):</b><br>Fundamentals of linear system concepts via solution of linear differential and difference equations. State space approach for multi-input multi-output (MIMO) linear systems. Introduction to concepts of linear system stability, controllability, observability, and minimal realization. </p>
-             
-            <p class="profile-body"><br><b>Integrated Circuit Design (16:332:588):</b><br>Design of digital integrated circuits based on NMOS, CMOS, bipolar BiCMOS and GaAs FETs; 
-                fabrication and modeling; analysis of saturating and non-saturating digital circuits, sequential logic circuits, semiconductor memories, gate arrays, PLA and GaAs LSI circuits.</p>
-
-            <p class="profile-body"><br><b>Embedded Systems I/III (14:332:493):</b><br>The course will present a systematic approach to FPGA implementation using VHDL by
-                providing the basic coding principles and hardware implementation using VHDL. The course will
-                have labs using Zybo FPGA boards with VHDL and will provide a valuable skill required for
-                FPGA design along with embedded software. </p>
-                
-
-
-        </div>
-        <!-- clubs -->
-        <br>
-        <br>
-        <div class="profile-main">
-            <h2 class="profile-name">Clubs</h2>
-            <img class="profile-custom" src="./images/RFR.png" alt="">
-            <br>
-            <p class="profile-position">RFR</p>
-            <p class="profile-body">Rutgers Formula Racing is a team of Rutgers Student who are dedicated to designing, manufacturing, and racing a Formula SAE race car against other schools. This year around, our car is transitioning from combustion to electric. Which has many benefits and challenges.</p>
-            <br>
-            <p class="profile-body">The RFR has 8 sub-teams that work on different systems of the car. I am currently on the Electronics/Electric Powertrain. My responsibilites include: researching ways to monitor and
-            identify faulty voltages of individual battery cells from a large Li-ion battery pack, designing vehicle's low-voltage
-            and high-voltage systems from 12V to 400V etc.</p>
-            <br>
-            <p class="profile-body">Although I know nothing about cars, I get to learn of all the engineering that goes behind every part of a car and I think that is glamorous and very exciting. In addition, we work with various tools such as Altium Designer, Fusion 360, TinkerCAD, LTspice etc.</p>
-             
-
-            <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                
-              
-                
-                
-        </div>
-    </div>
-    <!-- achievements -->
-    <div class="cardcustom">
-        <div class="profile-main">
-            <h2 class="profile-name">NASA HUNCH</h2>
-            <a href="./projects/Certificates/nasa2.JPG" target="_blank">
-                <img class="certificate" src="./projects/Certificates/nasa2.JPG" alt="">
-            </a>
-            <br>
-            <br>
-            <a href="./projects/Certificates/nasa1.JPG" target="_blank">
-                <img class="certificate" src="./projects/Certificates/nasa1.JPG" alt="">
-            </a>
-        </div>
-    
-        <br>
-        <br>
-        <div class="profile-main">
-            <h2 class="profile-name">Autodesk</h2>
-            <a href="./projects/Certificates/Autodesk Inventor.pdf" target="_blank">
-            <img class="certificate" src="./projects/Certificates/Inventor.JPG" alt="">
-            </a>
-
-            <br> <br> <br> <br>
-            <br> <br> <br> <br>
-            <br> <br> <br> <br>
-            <br> <br> <br> <br>
-            <br> <br> <br> <br>
-            <br> <br> <br> <br>
-        
-        </div>
-    </div>
-
-
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
-        crossorigin="anonymous"></script>
-
+    <footer id="site-footer"></footer>
 </body>
-
 </html>

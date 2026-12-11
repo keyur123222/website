@@ -1,328 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects Page</title>
-    <link rel="icon" href="images/LightningBob.gif">
-
-
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
-    <!-- styles -->
+    <title>Projects | Keyur Rana</title>
+    <meta name="description" content="Engineering projects by Keyur Rana: an FPGA raycasting engine, a custom 16-bit processor, FPGA game design in VHDL, a NASA HUNCH sleeping quarter, VEX robotics, digital circuits, and CAD.">
+    <meta name="theme-color" content="#0b1622">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects | Keyur Rana">
+    <meta property="og:description" content="FPGA graphics, processor design, NASA HUNCH, robotics, digital circuits, and CAD projects.">
+    <meta property="og:image" content="https://keyur123222.github.io/website/images/og.jpg">
+    <meta property="og:url" content="https://keyur123222.github.io/website/projects.html">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="stylesheet" href="main.css">
-
+    <script src="site.js" defer></script>
+    <script src="storm.js" defer></script>
 </head>
+<body>
+    <header id="site-header"></header>
 
-<body style="background-color:#e0dddd">
-    <!-- navbar -->
-    <div class="container">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-            <a href="#" class="navbar-brand">
-                <img src="./images/RutgersLogo2.png" alt="Rutgers Logo" width="24" height="24"
-                    class="d-incline-block align-top" />utgers University</a>
+    <main>
+        <section class="section page-top">
+            <div class="container">
+                <p class="eyebrow">Portfolio</p>
+                <h1 class="section-title">Projects</h1>
+                <p class="section-lead">Hardware, software, and mechanical design work, starting with my most recent projects and followed by the engineering coursework that got me started.</p>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#toggleMobileMenu"
-                aria-controls="toggleMobileMenu" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="toggleMobileMenu">
-                <ul class="navbar-nav ms-auto text-center">
-                    <li>
-                        <a href="./index.html" class="nav-link">Home</a>
-                    </li>
-                    <li>
-                        <a href="#" class="nav-link">Projects</a>
-                    </li>
-                    <li>
-                        <a href="./about.html" class="nav-link">About</a>
-                    </li>
-                    <li>
-                        <a href="./contact.html" class="nav-link">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-    </div>
+                <nav aria-label="Project categories">
+                    <ul class="chips">
+                        <li><a href="#featured">Featured</a></li>
+                        <li><a href="#digital-electronics">Digital Electronics</a></li>
+                        <li><a href="#principles-of-engineering">Principles of Engineering</a></li>
+                        <li><a href="#engineering-design">Engineering Design</a></li>
+                    </ul>
+                </nav>
 
-    <!-- table of conent -->
-    <div class="allcontent">
-        <h1> Table Of Contents </h1>
-
-        <p>
-            <a class="btn btn-primary" data-bs-toggle="collapse" href="#collapseExample" role="button"
-                aria-expanded="false" aria-controls="collapseExample">
-                Table Of Contents
-            </a>
-        </p>
-
-        <div class="collapse" id="collapseExample">
-            <div class=" card-body listOfItems">
-
-                <a class="tableOfContentButton col-lg-5" type="button" href="#Technical-Proejcts">Technical Projects</a>
-                <a class="tableOfContentButton col-lg-5" type="button" href="#Digital-Electronics">Digital
-                    Electronics</a>
-                <a class="tableOfContentButton col-lg-5" type="button" href="#Principles-Of-Engineering">Principles of
-                    Engineering</a>
-                <a class="tableOfContentButton col-lg-5" type="button" href="#IED-Projects">Introduction to Engineering
-                    Design</a>
-
-            </div>
-        </div>
-    </div>
-
-
-
-    <!-- postcards -->
-
-    <!-- Technical Projects -->
-    <div class="cardTitle" id="Technical-Proejcts">
-        <h1 class="text">Technical Projects</h1>
-        <div class="container postcard TechPro">
-            <!-- card1 -->
-            <div class="cards">
-                <div class="image-section img-one"></div>
-                <div class="content">
-                    <h2>Collapsible Sleeping Quarter</h2>
-                    <h3>NASA HUNCH</h3>
-                    <p>The collapsible sleeping quarters, built using telescopic poles, collapses down to a range of
-                        sizes to ensure sufficient space for internal components. The structure is held together by
-                        non-removable corner pieces and includes a control panel with a carbon dioxide sensor for air
-                        flow monitoring, communication components, and light controls.</p>
-                    <a href="https://drive.google.com/drive/folders/19nArnOvnRvbDNvTtkGoLf7mVHVvHnJ2d?usp=sharing"
-                        target="_blank" type="application/pdf">Read
-                        More</a>
+                <h2 class="subsection-title" id="featured">Featured</h2>
+                <div class="grid">
+                    <article class="card">
+                        <img class="card-img" src="images/raycaster.jpg" alt="Raycaster demo: a textured 3D corridor on a monitor, driven by a Zybo FPGA board in a green case" loading="lazy" width="900" height="566">
+                        <div class="card-body">
+                            <p class="card-tag">FPGA &middot; VHDL &middot; C</p>
+                            <h3>Raycasting Engine on an FPGA</h3>
+                            <p>A Wolfenstein-style 3D engine on the Zybo Z7-10 that splits the work between the ARM core (bare-metal C for game logic and raycasting) and the FPGA fabric (VHDL for HDMI timing, the frame buffer, and a PMOD joystick). It renders textured walls, floors, ceilings, and doors you can open, at 60 FPS over HDMI.</p>
+                            <div class="card-links">
+                                <a class="card-link" href="https://github.com/keyur123222/Raycaster" target="_blank" rel="noopener">View on GitHub</a>
+                                <a class="card-link" href="https://www.youtube.com/shorts/yK90zEmX5wo" target="_blank" rel="noopener">Watch demo</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/processor-block-diagram.png" alt="Section of the processor's Vivado block diagram showing the register file, ALU, UART, and controller" loading="lazy" width="900" height="565">
+                        <div class="card-body">
+                            <p class="card-tag">VHDL &middot; Computer architecture</p>
+                            <h3>Custom 16-bit Processor</h3>
+                            <p>A multi-cycle, application-specific processor designed in VHDL with its own instruction set, including custom instructions for video and UART. It has a Harvard memory architecture and a dual-port frame buffer for HDMI output, plus an assembler and simulator I wrote in Python.</p>
+                            <a class="card-link" href="https://github.com/keyur123222/Processor" target="_blank" rel="noopener">View on GitHub</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/flappybird2.jpg" alt="Pixel-art Flappy Bird sprite" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">FPGA &middot; VHDL</p>
+                            <h3>Flappy Bird on an FPGA</h3>
+                            <p>Designed and built a Flappy Bird game in VHDL, running on a Zybo Z7-10 FPGA development board.</p>
+                            <a class="card-link" href="https://github.com/keyur123222/FlappyBird" target="_blank" rel="noopener">View on GitHub</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/sleeping-quarter.jpg" alt="NASA HUNCH poster showing the collapsible sleeping quarter prototype and its control panel" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">NASA HUNCH &middot; Finalist</p>
+                            <h3>Collapsible Sleeping Quarter</h3>
+                            <p>Built from telescopic poles, the sleeping quarter collapses to a range of sizes to leave room for internal components. Non-removable corner pieces hold it together, and a control panel adds a CO&#8322; sensor for airflow monitoring, communication components, and light controls.</p>
+                            <a class="card-link" href="https://drive.google.com/drive/folders/19nArnOvnRvbDNvTtkGoLf7mVHVvHnJ2d?usp=sharing" target="_blank" rel="noopener">View project files</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img contain" src="images/MarbleSorter.JPG" alt="CAD render of the marble sorter robot" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">VEX Robotics</p>
+                            <h3>Marble Sorter</h3>
+                            <p>Designed and built a robot that sorts 20 marbles with different properties and appearances using VEX Robotics.</p>
+                            <a class="card-link" href="https://drive.google.com/drive/folders/1xkrFJfK1IDYHCRPJCduind4f7WMY5aT2?usp=sharing" target="_blank" rel="noopener">View project files</a>
+                        </div>
+                    </article>
                 </div>
             </div>
-            <!-- card2 -->
-            <div class="cards">
-                <div class="image-section img-two"></div>
-                <div class="content">
-                    <h2>Marble Sorter</h2>
-                    <h3>VEX Robotics</h3>
-                    <p>Designing and building of a robot that sorts 20 marbles with different properties and appearances using VEX Robotics.</p>
-                    <a href="https://drive.google.com/drive/folders/1xkrFJfK1IDYHCRPJCduind4f7WMY5aT2?usp=sharing"
-                        target="_blank">Read More</a>
+        </section>
+
+        <hr class="divider">
+
+        <section class="section">
+            <div class="container">
+                <p class="eyebrow">Foundations</p>
+                <h2 class="section-title">Engineering coursework projects</h2>
+                <p class="section-lead">Earlier projects from my engineering courses in digital logic, mechanical principles, and CAD. Each one links to the full report (PDF).</p>
+
+                <h3 class="subsection-title" id="digital-electronics">Digital Electronics</h3>
+                <div class="grid grid-compact">
+                    <article class="card">
+                        <img class="card-img" src="images/Rng.jpg" alt="Illustration of a pair of dice" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Circuits</p>
+                            <h3>Random Number Generator</h3>
+                            <p>Soldered a random number generator that outputs numbers from 1 to 6.</p>
+                            <a class="card-link" href="projects/DE/Random%20Number%20Generator.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/Fireplace.jpg" alt="Illustration of a brick fireplace" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Circuits</p>
+                            <h3>Fireplace Controller</h3>
+                            <p>Designed and built a fireplace control circuit that detects a faulty sensor within the circuit.</p>
+                            <a class="card-link" href="projects/DE/Fire%20Place%20Circuit.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/vote.jpg" alt="Illustration of a person casting a ballot" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Circuits</p>
+                            <h3>Majority Vote</h3>
+                            <p>Simplified long Boolean expressions, simulated the circuit in Multisim, and built it on a physical breadboard.</p>
+                            <a class="card-link" href="projects/DE/Majority%20Vote%20Project.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/60.jpg" alt="Seven-segment display showing 60" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Circuits</p>
+                            <h3>Sixty Second Timer</h3>
+                            <p>A circuit that counts from 0 to 60 seconds using AOI logic. Simulated in Multisim and built on a breadboard.</p>
+                            <a class="card-link" href="projects/DE/Sixty%20Second%20Timer.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/birthday.jpg" alt="Seven-segment display characters A to Z and 0 to 9" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Circuits</p>
+                            <h3>Birthday Display</h3>
+                            <p>A breadboard circuit that displays a birth date, simplified with truth tables and Karnaugh maps and implemented in AOI and NAND logic.</p>
+                            <a class="card-link" href="projects/DE/Birthday%20Project.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/tollbooth1.jpg" alt="Illustration of a car at a tollbooth" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Circuits</p>
+                            <h3>Tollbooth</h3>
+                            <p>A gate that opens and closes when the right buttons are pressed, built with a PLD, myDAQ, breadboard, and VEX parts.</p>
+                            <a class="card-link" href="projects/DE/Tollbooth.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/tollbooth.png" alt="Illustration of a tollbooth with a gate arm" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Microcontroller</p>
+                            <h3>Tollbooth Revisited</h3>
+                            <p>Rebuilt the tollbooth with an Arduino instead of a CMOD S6 to automate it and simulate a real-life tollbooth.</p>
+                            <a class="card-link" href="projects/DE/Tollbooth%20Revisted%20Project.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img contain" src="images/serve.png" alt="Now Serving sign" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Circuits</p>
+                            <h3>Now Serving Display</h3>
+                            <p>Designed, simulated, and built a "now serving" display using a multiplexer and AOI logic.</p>
+                            <a class="card-link" href="projects/DE/Now%20Serving%20Project.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="subsection-title" id="principles-of-engineering">Principles of Engineering</h3>
+                <div class="grid grid-compact">
+                    <article class="card">
+                        <img class="card-img contain" src="images/Hydro.jpg" alt="Hydrogen fuel cell model car" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Power</p>
+                            <h3>Hydrogen Fuel Cell Car</h3>
+                            <p>A fuel cell combines hydrogen and oxygen to produce electricity, heat, and water. The electricity powered the car's servo.</p>
+                            <a class="card-link" href="projects/POE/Hydrogen%20Cell%20Car.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img contain" src="images/Gears.png" alt="Drawing of sprockets connected by a chain" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Mechanical advantage</p>
+                            <h3>Compound Machine</h3>
+                            <p>Combined several simple machines to lift heavy objects vertically with very little rotational force.</p>
+                            <a class="card-link" href="projects/POE/Compound%20Machine.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/Renewable.jpg" alt="Foam insulation test box lit by a bulb inside" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">Thermal testing</p>
+                            <h3>Renewable Insulation</h3>
+                            <p>Insulation made from recyclable, low-cost household materials. Recorded and graphed temperatures to measure how well it held heat.</p>
+                            <a class="card-link" href="projects/POE/Renewable%20Insulation.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="subsection-title" id="engineering-design">Introduction to Engineering Design</h3>
+                <div class="grid grid-compact">
+                    <article class="card">
+                        <img class="card-img contain" src="images/Train.png" alt="CAD model of a toy locomotive" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">CAD</p>
+                            <h3>Locomotive Model</h3>
+                            <p>Designed a locomotive and produced its technical drawings in Autodesk Inventor.</p>
+                            <a class="card-link" href="projects/IED/TRAIN%20PROJECT.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/Flashlight.JPG" alt="CAD render of the reverse-engineered flashlight" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">CAD</p>
+                            <h3>Reverse Engineering</h3>
+                            <p>Reverse-engineered a flashlight using a dial caliper and other measuring tools, then modeled it in Autodesk Inventor.</p>
+                            <a class="card-link" href="projects/IED/REVERSE%20ENGINEERING%20PROJECT.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img class="card-img" src="images/Button%20Maker.JPG" alt="CAD assembly of a button maker" loading="lazy">
+                        <div class="card-body">
+                            <p class="card-tag">CAD</p>
+                            <h3>Button Maker</h3>
+                            <p>Technical drawings and assembly of a button maker in Autodesk Inventor.</p>
+                            <a class="card-link" href="projects/IED/Button%20Maker.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
+    </main>
 
-            <!-- card3 -->
-            <div class="cards">
-                <div class="image-section img-three"></div>
-                <div class="content">
-                    <h2>Flappy Bird</h2>
-                    <h3>FPGA - VHDL</h3>
-                    <p>Designing and building of a Flappy Bird game in VHDL running on Zybo Z7-10 FPGA development board.</p>
-                    <a href="https://github.com/keyur123222/FlappyBird"
-                        target="_blank">Read More</a>
-                </div>
-            </div>    
-
-        </div>
-    </div>
-
-
-
-    <!-- digital electronics -->
-    <div class="cardTitle" id="Digital-Electronics">
-        <h1 class="text">Digital Electronics</h1>
-        <div class="container postcard DE">
-            <!-- card1 -->
-            <div class="cards">
-                <div class="image-section img-one"></div>
-                <div class="content">
-                    <h2>Random Number Generator</h2>
-                    <h3>Circuits</h3>
-                    <p>Soldering a Random Number Generator that outputs numbers from 1-6.</p>
-                    <a href="./projects/DE/Random Number Generator.pdf" target="_blank" type="application/pdf">Read
-                        More</a>
-                </div>
-            </div>
-            <!-- card2 -->
-            <div class="cards">
-                <div class="image-section img-two"></div>
-                <div class="content">
-                    <h2>Fire Place</h2>
-                    <h3>Circuits</h3>
-                    <p>Designing and building a Fireplace control circuit that determines the presence of faulty sensor
-                        within the circuit. </p>
-                    <a href="./projects/DE/Fire Place Circuit.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card3 -->
-            <div class="cards">
-                <div class="image-section img-three"></div>
-                <div class="content">
-                    <h2>Majority Vote</h2>
-                    <h3>Circuits</h3>
-                    <p>Practiced methods of simplifying long and complicated Boolean expressions. Built circuit on a virtual simulated program called MULTISIM and integrated it onto a physical breadboard.</p>
-                    <a href="./projects/DE/Majority Vote Project.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card4 -->
-            <div class="cards">
-                <div class="image-section img-four"></div>
-                <div class="content">
-                    <h2>Sixty Second Timer</h2>
-                    <h3>Circuits</h3>
-                    <p>A circuit that counts from 0 to 60 seconds. Simulated on Multisim and constructed on a
-                        breadboard. Uses AOI logic.</p>
-                    <a href="./projects/DE/Sixty Second Timer.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card5 -->
-            <div class="cards">
-                <div class="image-section img-five"></div>
-                <div class="content">
-                    <h2>Birthday Project</h2>
-                    <h3>Circuits</h3>
-                    <p>Custom breadboard circuit that displays student's birthdate. Designed and simplified using
-                        truthtables and Karnaugh maps. Implemented with AOI and NAND logic. </p>
-                    <a href="./projects/DE/Birthday Project.pdf" target="_blank" type="application/pdf">Read
-                        More</a>
-                </div>
-            </div>
-            <!-- card6 -->
-            <div class="cards">
-                <div class="image-section img-six"></div>
-                <div class="content">
-                    <h2>Tollbooth</h2>
-                    <h3>Circuits</h3>
-                    <p>Gate that opens and closes when appropriate buttons are pressed. Designed and build using PLD
-                        myDAQ, breadboard and VEX components.</p>
-                    <a href="./projects/DE/Tollbooth.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card7 -->
-            <div class="cards">
-                <div class="image-section img-seven"></div>
-                <div class="content">
-                    <h2>Tollbooth Revisted</h2>
-                    <h3>Microcontroller</h3>
-                    <p>Revisted previous Tollbooth project and implemented with Arduino instead of CMOD S6 to automate and simulate real-life tollbooth.</p>
-                    <a href="./projects/DE/Tollbooth Revisted Project.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card8 -->
-            <div class="cards">
-                <div class="image-section img-eight"></div>
-                <div class="content">
-                    <h2>Now Serving Project</h2>
-                    <h3>Circuits</h3>
-                    <p>Design, simulate and build a now serving display using computer simulated circuit, breadboard, multiplexer and AOI logic.</p>
-                    <a href="./projects/DE/Now Serving Project.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Principles Of Engineering -->
-    <div class="cardTitle" id="Principles-Of-Engineering">
-        <h1 class="text">Principles of Engineering</h1>
-        <div class="container postcard POE">
-            <!-- card1 -->
-            <div class="cards">
-                <div class="image-section img-one"></div>
-                <div class="content">
-                    <h2>Hydrogen Cell Car</h2>
-                    <h3>Power</h3>
-                    <p>With the depletion of global resources, other energy sources are needed to power common
-                        transportation methods. Hydrogen fuel cell conbines oxygen and hydrogen to produce electricity,
-                        heat, and water. Fuel cells convert chemical energy into electricty which was used to power the
-                        car's servo.</p>
-                    <a href="./projects/POE/Hydrogen Cell Car.pdf" target="_blank" type="application/pdf">Read
-                        More</a>
-                </div>
-            </div>
-            <!-- card2 -->
-            <div class="cards">
-                <div class="image-section img-two"></div>
-                <div class="content">
-                    <h2>Compounds Machine</h2>
-                    <h3>Mechnical Advantage</h3>
-                    <p>A compound machine containing multiple simple machines to lift large/heavy objects in the
-                        verticle direction using very little rotational force.</p>
-                    <a href="./projects/POE/Compound Machine.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card3 -->
-            <div class="cards">
-                <div class="image-section img-three"></div>
-                <div class="content">
-                    <h2>Renewable Insulation</h2>
-                    <h3>Circuits</h3>
-                    <p>Insulation made using recyclable, economical and enviornmentally friendly household materials.
-                        Recorded and graphed
-                        temperatures to measure system's efficiency in containing heat.</p>
-                    <a href="./projects/POE/Renewable Insulation.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    </div>
-
-
-
-    <!-- IED projects -->
-    <div class="cardTitle" id="IED-Projects">
-        <h1 class="text">Introduction to Engineering Design</h1>
-        <div class="container postcard IED">
-            <!-- card1 -->
-            <div class="cards">
-                <div class="image-section img-one"></div>
-                <div class="content">
-                    <h2>Train Project</h2>
-                    <h3>CAD</h3>
-                    <p>Desinging and technical drawings of Locomotive in Autodesk Inventor.</p>
-                    <a href="./projects/IED/TRAIN PROJECT.pdf" target="_blank" type="application/pdf">Read More</a>
-                </div>
-            </div>
-            <!-- card2 -->
-            <div class="cards">
-                <div class="image-section img-two"></div>
-                <div class="content">
-                    <h2>Reverse Engineering </h2>
-                    <h3>CAD</h3>
-                    <p>Reverse Engineering of Flashlight using Autodesk Inventor and measuring instruments like Dial
-                        Caliper.</p>
-                    <a href="./projects/IED/REVERSE ENGINEERING PROJECT.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card3 -->
-            <div class="cards">
-                <div class="image-section img-three"></div>
-                <div class="content">
-                    <h2>Button Maker</h2>
-                    <h3>CAD</h3>
-                    <p>Technical drawings and assembly of the Button maker in Autodesk Inventor. </p>
-                    <a href="./projects/IED/Button Maker.pdf" target="_blank">Read More</a>
-                </div>
-            </div>
-            <!-- card4 -->
-            <!-- <div class="cards">
-                <div class="image-section img-four"></div>
-                <div class="content">
-                    <h2>Model Creation</h2>
-                    <h3>CAD</h3>
-                    <p>Creating 3D models in Autodesk Inventor.</p>
-                    <a href="./projects/IED/Model Creation.pdf" target="_blank" >Read More</a>
-                </div>
-            </div> -->
-        </div>
-    </div>
-
-
-
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
-        crossorigin="anonymous"></script>
-
+    <footer id="site-footer"></footer>
 </body>
-
 </html>
