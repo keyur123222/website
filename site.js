@@ -50,11 +50,52 @@
     footer.className = "site-footer";
     footer.innerHTML =
       '<div class="container footer-inner">' +
-      "<p>&copy; " + new Date().getFullYear() + " Keyur Rana</p>" +
+      '<p class="egg">&copy; ' + new Date().getFullYear() + " Keyur Rana</p>" +
       '<ul class="footer-links">' +
       '<li><a href="' + LINKEDIN + '" target="_blank" rel="noopener">LinkedIn</a></li>' +
       '<li><a href="' + GITHUB + '" target="_blank" rel="noopener">GitHub</a></li>' +
       '<li><a href="' + EMAIL + '">Email</a></li>' +
       "</ul></div>";
   }
+
+  // Easter egg: tap the footer copyright 5 times quickly, or enter the
+  // Konami code, to visit the original (pre-redesign) site in /classic/.
+  function goClassic() {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      location.href = "classic/index.html";
+      return;
+    }
+    var flash = document.createElement("div");
+    flash.className = "egg-flash";
+    document.body.appendChild(flash);
+    setTimeout(function () {
+      location.href = "classic/index.html";
+    }, 650);
+  }
+
+  var egg = footer && footer.querySelector(".egg");
+  if (egg) {
+    var taps = 0, resetTimer;
+    egg.addEventListener("click", function () {
+      taps++;
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(function () { taps = 0; }, 1500);
+      if (taps >= 5) {
+        taps = 0;
+        goClassic();
+      }
+    });
+  }
+
+  var KONAMI = ["ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight", "b", "a"];
+  var pos = 0;
+  document.addEventListener("keydown", function (e) {
+    var key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    pos = key === KONAMI[pos] ? pos + 1 : key === KONAMI[0] ? 1 : 0;
+    if (pos === KONAMI.length) {
+      pos = 0;
+      goClassic();
+    }
+  });
 })();
