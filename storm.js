@@ -27,88 +27,12 @@
   resize();
   window.addEventListener("resize", resize);
 
-  function rand(a, b) {
-    return a + Math.random() * (b - a);
-  }
-
-  // Break a straight segment into finer and finer jags (midpoint
-  // displacement), so the bolt is jagged at every scale, not a few long lines.
-  function jag(ax, ay, bx, by, disp, out) {
-    if (disp < 1.5) {
-      out.push([bx, by]);
-      return;
-    }
-    var dx = bx - ax, dy = by - ay;
-    var len = Math.sqrt(dx * dx + dy * dy) || 1;
-    var off = rand(-disp, disp);
-    var mx = (ax + bx) / 2 + (-dy / len) * off;
-    var my = (ay + by) / 2 + (dx / len) * off;
-    jag(ax, ay, mx, my, disp / 2, out);
-    jag(mx, my, bx, by, disp / 2, out);
-  }
-
-  // Build one bolt: a wandering spine that keeps its own heading, with
-  // thinner branches that fan outward on alternating sides.
-  function makeBolt(x, y, length, heading, width, depth) {
-    var pts = [[x, y]];
-    var segs = [];
-    var angle = heading;
-    var travelled = 0;
-    var lastBranch = 0;
-    var side = Math.random() < 0.5 ? -1 : 1;
-    var branchChance = depth === 0 ? 0.45 : 0.25;
-
-    while (travelled < length) {
-      var step = Math.min(rand(35, 70), length - travelled + 1);
-      // wander, but drift back toward this bolt's own heading so branches
-      // keep fanning out instead of bending back parallel to the trunk
-      angle += rand(-0.35, 0.35);
-      angle += (heading - angle) * 0.3;
-      angle = Math.max(Math.PI * 0.08, Math.min(Math.PI * 0.92, angle));
-
-      var nx = x + Math.cos(angle) * step;
-      var ny = y + Math.sin(angle) * step;
-      jag(x, y, nx, ny, step * 0.22, pts);
-      x = nx;
-      y = ny;
-      travelled += step;
-
-      var spaced = travelled - lastBranch > 80 && travelled > length * 0.15;
-      if (depth < 3 && spaced && travelled < length * 0.85 && Math.random() < branchChance) {
-        side = -side;
-        var flare = heading + side * rand(0.6, 0.95);
-        segs = segs.concat(makeBolt(x, y, (length - travelled) * rand(0.4, 0.7), flare, width * 0.6, depth + 1));
-        lastBranch = travelled;
-      }
-    }
-    segs.unshift({ pts: pts, width: width, fade: [1, 0.75, 0.55, 0.4][depth] });
-    return segs;
-  }
+  var L = window.Lightning;
+  var rand = L.rand;
 
   function drawBolt(segs, alpha) {
     ctx.clearRect(0, 0, w, h);
-    if (alpha <= 0) return;
-    ctx.lineCap = "round";
-    ctx.lineJoin = "round";
-    var base = alpha;
-    segs.forEach(function (s) {
-      alpha = base * s.fade;
-      ctx.beginPath();
-      ctx.moveTo(s.pts[0][0], s.pts[0][1]);
-      for (var i = 1; i < s.pts.length; i++) ctx.lineTo(s.pts[i][0], s.pts[i][1]);
-      // glow
-      ctx.shadowColor = "rgba(168, 85, 247, " + alpha + ")";
-      ctx.shadowBlur = 24;
-      ctx.strokeStyle = "rgba(168, 85, 247, " + alpha * 0.6 + ")";
-      ctx.lineWidth = s.width * 3;
-      ctx.stroke();
-      // core
-      ctx.shadowBlur = 6;
-      ctx.strokeStyle = "rgba(237, 222, 255, " + alpha + ")";
-      ctx.lineWidth = s.width;
-      ctx.stroke();
-    });
-    ctx.shadowBlur = 0;
+    L.draw(ctx, segs, alpha, 24);
   }
 
   // Brightness over time: a main strike, a quick dip, a re-strike, then fade.
@@ -126,7 +50,7 @@
   function strike() {
     if (document.hidden) return schedule();
     var x = rand(w * 0.08, w * 0.92);
-    var segs = makeBolt(x, -10, h * rand(0.5, 0.85), Math.PI / 2 + rand(-0.25, 0.25), rand(1.6, 2.4), 0);
+    var segs = L.bolt(x, -10, h * rand(0.5, 0.85), Math.PI / 2 + rand(-0.25, 0.25), rand(1.6, 2.4), 0);
     flash.style.setProperty("--fx", (x / w) * 100 + "%");
     var start = performance.now();
     function frame(now) {
